@@ -73,6 +73,9 @@ each:
     - Shows how to use output pagination within `cmd2` apps via the `ppaged` method
 - [persistent_history.py](https://github.com/python-cmd2/cmd2/blob/main/examples/persistent_history.py)
     - Shows how to enable persistent history in your `cmd2` application
+- [mcp_server.py](https://github.com/python-cmd2/cmd2/blob/main/examples/mcp_server.py)
+    - Gives the application's prompt to an agent through an MCP server, either on its own over stdio
+      or beside a person over HTTP, with the commands the agent may run chosen by the application
 - [pretty_print.py](https://github.com/python-cmd2/cmd2/blob/main/examples/pretty_print.py)
     - Demonstrates use of rich within cmd2 for pretty-printing arbitrary Python data structures like
       dictionaries.

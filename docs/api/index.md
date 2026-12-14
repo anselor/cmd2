@@ -25,6 +25,7 @@ incremented according to the [Semantic Version Specification](https://semver.org
 - [cmd2.decorators](./decorators.md) - decorators for `cmd2` commands
 - [cmd2.exceptions](./exceptions.md) - custom `cmd2` exceptions
 - [cmd2.history](./history.md) - classes for storing the history of previously entered commands
+- [cmd2.mcp](./mcp.md) - mixin which gives an agent the application's prompt through an MCP server
 - [cmd2.parsing](./parsing.md) - classes for parsing and storing user input
 - [cmd2.plugin](./plugin.md) - data classes for hook methods
 - [cmd2.pt_utils](./pt_utils.md) - utilities related to prompt-toolkit

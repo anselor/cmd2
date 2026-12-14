@@ -25,6 +25,14 @@
       after `macro create fake {1} "{{1}}"`, running `fake help` calls `help` with the literal
       argument `{1}`. Placeholder text in a supplied argument is also preserved.
 - Enhancements
+    - Added `cmd2.mcp.McpMixin`, which gives an agent the application's prompt through an
+      [MCP](https://modelcontextprotocol.io) server. The agent runs command lines with one tool and
+      answers a command's requests for input with another. `mcp_serve()` serves an agent over stdio
+      in place of the prompt, and `mcp_start()` serves agents over HTTP while a person uses the
+      prompt. The application chooses the commands an agent may run, which by default are `help` and
+      `shortcuts`, and may publish skills. It needs the new `mcp` extra: `pip install cmd2[mcp]`.
+      See the [mcp_server.py](https://github.com/python-cmd2/cmd2/blob/main/examples/mcp_server.py)
+      example.
     - `enable_bottom_toolbar=True` now keeps the toolbar visible and refreshing during command
       execution. Command output appears above it. A line of output left unfinished when a command
       ends is ended there, so the next prompt starts on a new line while the toolbar is enabled.

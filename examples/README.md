@@ -73,6 +73,9 @@ each:
     - Shows how to use output pagination within `cmd2` apps via the `ppaged` method
 - [persistent_history.py](https://github.com/python-cmd2/cmd2/blob/main/examples/persistent_history.py)
     - Shows how to enable persistent history in your `cmd2` application
+- [mcp_guide.py](https://github.com/python-cmd2/cmd2/blob/main/examples/mcp_guide.py)
+    - Lets an agent guide the person at the prompt through an MCP server. The agent can read the
+      help to work out the commands and their syntax, but can't run the application's commands
 - [mcp_server.py](https://github.com/python-cmd2/cmd2/blob/main/examples/mcp_server.py)
     - Gives the application's prompt to an agent through an MCP server, either on its own over stdio
       or beside a person over HTTP, with the commands the agent may run chosen by the application
